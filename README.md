@@ -2,7 +2,7 @@
 
 Computer Science and Engineering undergraduate at Manipal Institute of Technology.
 
-[GitHub](https://github.com/proxydvoynik) · [LinkedIn](https://www.linkedin.com/in/harshithsaveesh/)
+[LinkedIn](https://www.linkedin.com/in/harshithsaveesh/)
 
 ## About
 
