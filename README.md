@@ -1,165 +1,34 @@
+# Harshith Saveesh
 
-<div align="center">
+Computer Science and Engineering undergraduate at Manipal Institute of Technology.
 
-# 二世アストロン
+[GitHub](https://github.com/proxydvoynik) · [LinkedIn](https://www.linkedin.com/in/harshithsaveesh/)
 
-## **Nisei Asutoron**
+## About
 
-> *"The path is still being walked."*
+I build web apps and like working on the data behind them. I’m currently learning Java backend development and practicing data structures and algorithms.
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&duration=3500&pause=1200&color=8B0000&center=true&vCenter=true&width=700&lines=Harshith+Saveesh;Creative+Developer;Future+Full+Stack+Engineer;Documenting+the+Journey+Towards+Mastery" />
+## Featured Projects
 
-</div>
+- **[Anime Drop Predictor](https://github.com/proxydvoynik/Anime-Drop-Predictor)** · [v1.0.0](https://github.com/proxydvoynik/Anime-Drop-Predictor/releases/tag/v1.0.0)  
+  Co-built an app that estimates how many episodes someone will watch **if they drop a TV anime**, using show metadata and a public MyAnimeList history or manual profile. A `HistGradientBoostingRegressor` trained on 30,859 drops with leave-one-out viewer profiles averaged 6.95 episodes of mean absolute error and 1.90 of median absolute error across separate five-fold splits by viewer and title.  
+  *Flask, scikit-learn, vanilla HTML/CSS/JS. Three-column Bento dashboard with no frontend build step and keyless AniList GraphQL and Kitsu REST integrations.*
 
----
+- **[CivicFix](https://github.com/proxydvoynik/CivicFix)**  
+  A civic issue tracker for Thalassery that maps reports to 53 municipal wards and uses Gemini to suggest categories from uploaded photos.  
+  *React, Firebase, Leaflet, Turf.js, Gemini API.*
 
-# 「About」
+- **[Rank Game](https://github.com/proxydvoynik/Rank_Game)**  
+  A timed ranking puzzle built to run inside Reddit, with touch-friendly drag-and-drop and automatic swaps when players drop an item onto an occupied slot.  
+  *GameMaker, HTML5, Devvit Web.*
 
-I'm **Harshith Saveesh**, a second-year B.Tech Computer Science student at **MIT Manipal**.
+## Tech Stack
 
-I enjoy building software that blends creativity, engineering, and storytelling. My goal is to become a **Full Stack Software Engineer** with a strong backend foundation and the ability to craft polished user experiences.
+- **Languages** · Python, JavaScript, Java, C
+- **Web / Mobile** · HTML, CSS, Flask, React, Tailwind CSS
+- **Data / ML** · scikit-learn, NumPy, Matplotlib
+- **Tools** · Git, Git LFS, Vite, GameMaker
 
-Outside of programming, you'll usually find me exploring anime, Japanese culture, photography, games, and experimenting with interface design.
+## Education
 
----
-
-# 「Current Chapter」
-
-```text
-Education
-──────────────
-MIT Manipal
-B.Tech Computer Science
-Second Year
-
-Current Goal
-──────────────
-Software Development Engineer
-Full Stack Engineer
-
-Current Focus
-──────────────
-• Data Structures & Algorithms
-• Java Backend
-• React
-• Full Stack Development
-```
-
----
-
-# 「Current Arsenal」
-
-## Languages
-
-| Technology | Status |
-|------------|--------|
-| ☗ Java | Primary Craft |
-| ☗ Python | Building Confidence |
-| ☗ JavaScript | Building Confidence |
-| ☗ C | Building Confidence |
-
-## Frontend
-
-| Technology | Status |
-|------------|--------|
-| React | Building Confidence |
-| HTML5 | Comfortable |
-| CSS3 | Comfortable |
-
-## Scientific Computing
-
-- NumPy
-- Matplotlib
-
----
-
-# 「The Road Ahead」
-
-Currently forging:
-
-- Data Structures & Algorithms
-- AI & Automation
-
-
----
-
-# 「Featured Works」
-
-## 🎮 Rank Game
-
-> A daily interactive ranking game designed to turn passive Reddit scrolling into active community debates.
-> 
-> **Stack:** Reddit Devvit • GameMaker • HTML5 / JavaScript
-
-### 🔬 The Fascination
-Why are Redditors so obsessed with tier lists and ranking debates? I wanted to see if we could harness the natural human urge to sort and argue into a lightweight, daily, interactive game that turns passive scrolling into active, debate-driven engagement in the comment section.
-
-### 🛠️ The Build
-A GameMaker-powered puzzle experience exported to HTML5 and served directly inside Reddit feeds using Devvit Web. We built robust touchscreen drag-and-drop mechanics, slot-swapping logic, and a clean, responsive UI that loads and plays smoothly within the constrained iframe of Reddit's mobile and desktop feeds.
-
-### 🧠 The Lesson
-Gamifying debate is the ultimate driver of engagement. The technical challenge of GML mouse snapping and state tracking was trivial compared to the design challenge of choosing categories that are just controversial or interesting enough to make players head straight to the comments to discuss and defend their answers.
-
----
-
-## 🏙️ CivicFix
-
-> An AI-driven hyperlocal command centre and gamified reputation platform that empowers citizens of Thalassery Town to report, verify, and resolve municipal infrastructure issues in real-time.
-
-### 🌟 Core Capabilities
-- **Autonomous Agentic Triage**: Real-time image category classification, automated duplication merge checks ($d \le 250\text{m}$), and closed-loop visual audits of maintenance repairs using Gemini 2.5 Flash.
-- **Hierarchical Geocoding Engine**: Point-in-Polygon ray-casting and Haversine centroid fallback pipelines mapping clicked map coordinates to Thalassery's 53 distinct municipal wards.
-- **Gamified Warden Progression**: An anonymous authorisation system that tracks community contributions, awarding Karma Points (KP) to dynamically promote contributors through five ranks (Cadet Warden $\rightarrow$ Thalassery Warden).
-- **High-Density Command UX**: A premium glassmorphic interface featuring live meteorological graphs, environmental health spider charts, interactive alert workspaces, and a live rolling terminal log of the background AI agent's decisions.
-
-**Focus**
-- Multimodal AI Agents
-- Geo-Spatial Geocoding
-- Gamification & Community Reputation
-- Command Centre UI/UX
-
-# 「Interests」
-
-```text
-Anime
-Japanese Culture
-Photography
-Games
-```
-
----
-
-# 「Currently Listening」
-
-> 🎧 Listening to Ado
-
----
-
-# 「Philosophy」
-
-> **There is no final version.**
->
-> **Only iterations.**
-
----
-
-# 「Walk Beside Me」
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/harshithsaveesh/)
-[![Instagram](https://img.shields.io/badge/Instagram-000?style=for-the-badge&logo=instagram)](https://www.instagram.com/_literally._.astro_)
-
-</div>
-
----
-
-<div align="center">
-
-### 二世アストロン
-
-### NISEI ASUTORON
-
-*"The journey continues."*
-
-</div>
+**Manipal Institute of Technology** · B.Tech in Computer Science and Engineering, 2025–2029
